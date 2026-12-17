@@ -625,6 +625,9 @@
       "/PLL_OUTB_TERM": [
         "RF_50"
       ],
+      "Net-(C10-Pad1)": [
+        "RF_50"
+      ],
       "Net-(C10-Pad2)": [
         "RF_50"
       ],
@@ -640,6 +643,12 @@
       "Net-(C12-Pad2)": [
         "RF_50"
       ],
+      "Net-(C24-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(C25-Pad1)": [
+        "RF_50"
+      ],
       "Net-(C26-Pad1)": [
         "RF_50"
       ],
@@ -652,7 +661,22 @@
       "Net-(C29-Pad2)": [
         "Power"
       ],
+      "Net-(C30-Pad1)": [
+        "RF_50"
+      ],
+      "Net-(C30-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(C32-Pad1)": [
+        "RF_50"
+      ],
       "Net-(C32-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(C35-Pad1)": [
+        "RF_50"
+      ],
+      "Net-(C35-Pad2)": [
         "RF_50"
       ],
       "Net-(C36-Pad2)": [
@@ -661,67 +685,43 @@
       "Net-(C39-Pad1)": [
         "RF_50"
       ],
+      "Net-(C72-Pad2)": [
+        "Power"
+      ],
+      "Net-(C74-Pad2)": [
+        "Power"
+      ],
+      "Net-(C76-Pad2)": [
+        "Power"
+      ],
+      "Net-(C78-Pad2)": [
+        "Power"
+      ],
+      "Net-(C80-Pad2)": [
+        "Power"
+      ],
       "Net-(C82-Pad2)": [
         "Power"
       ],
       "Net-(C86-Pad1)": [
         "RF_50"
       ],
-      "Net-(J1-In)": [
+      "Net-(C86-Pad2)": [
+        "RF_50"
+      ],
+      "Net-(FL3-Pad4)": [
         "RF_50"
       ],
       "Net-(Q2-D)": [
         "Power"
       ],
-      "Net-(T1-P-Pad6)": [
-        "RF_50"
-      ],
-      "Net-(U10-EN)": [
-        "Power"
-      ],
-      "Net-(U11-EN)": [
-        "Power"
-      ],
-      "Net-(U12-EN)": [
-        "Power"
-      ],
-      "Net-(U13-EN)": [
-        "Power"
-      ],
-      "Net-(U3-LO)": [
+      "Net-(R51-Pad2)": [
         "RF_50"
       ],
       "Net-(U4-RFoutAP)": [
         "RF_50"
       ],
       "Net-(U4-RFoutBP)": [
-        "RF_50"
-      ],
-      "Net-(U5-RF1)": [
-        "RF_50"
-      ],
-      "Net-(U5-RF2)": [
-        "RF_50"
-      ],
-      "Net-(U6-EN)": [
-        "Power"
-      ],
-      "Net-(U7-Pad1)": [
-        "RF_50"
-      ],
-      "Net-(U7-Pad2)": [
-        "RF_50"
-      ],
-      "Net-(U8-Pad1)": [
-        "RF_50"
-      ],
-      "Net-(U8-Pad3)": [
-        "RF_50"
-      ],
-      "Net-(U9-Pad1)": [
-        "RF_50"
-      ],
-      "Net-(U9-Pad3)": [
         "RF_50"
       ]
     },
